@@ -3,7 +3,7 @@
   Para adicionar uma nova aula:
   1. copie o HTML para a pasta slides;
   2. copie um bloco abaixo e ajuste as informações;
-  3. use status: "disponivel" e destaque: false na aula mais recente.
+  3. use status: "disponivel" e destaque: true na aula mais recente.
 */
 window.AULAS = [
   {
@@ -73,7 +73,7 @@ window.AULAS = [
     slides: 61,
     duracao: "Aula interativa",
     status: "disponivel",
-    destaque: true,
+    destaque: false,
     arquivo: "./slides/05-excel-negocios-imobiliarios.html"
   },
   {
