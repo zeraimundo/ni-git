@@ -3,7 +3,7 @@
   Para adicionar uma nova aula:
   1. copie o HTML para a pasta slides;
   2. copie um bloco abaixo e ajuste as informações;
-  3. use status: "disponivel" e destaque: true na aula mais recente.
+  3. use status: "disponivel" e destaque: false na aula mais recente.
 */
 window.AULAS = [
   {
@@ -75,5 +75,19 @@ window.AULAS = [
     status: "disponivel",
     destaque: true,
     arquivo: "./slides/05-excel-negocios-imobiliarios.html"
+  },
+  {
+    numero: 6,
+    titulo: "Google Earth Pro: localização e entorno",
+    resumo: "Compare dois imóveis em Manaíra: meça o percurso até a escola, delimite uma quadra e observe mudanças nas imagens históricas.",
+    topicos: ["Google Earth Pro", "Medições", "Análise do entorno"],
+    icone: "◎",
+    estilo: "devices",
+    data: "9 dez. 2026",
+    slides: 13,
+    duracao: "Aula prática",
+    status: "disponivel",
+    destaque: true,
+    arquivo: "./slides/06-google-earth-pro.html"
   }
 ];
